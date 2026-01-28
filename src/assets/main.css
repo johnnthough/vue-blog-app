@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary-color: #000;
+  --accent-color: #d4ff3f; /* The lime green from the "Updates" tag */
+  --text-muted: #666;
+  --bg-color: #ffffff;
+  --card-bg: #000000;
+  --font-main: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Base Resets */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased; /* Makes fonts look crisper */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Link Resets - This fixes the blue/underlined text globally */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s ease;
+}
+
+/* Global Container */
+.container {
+  max-width: 1200px; /* Slightly wider for the Nexus grid feel */
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3, h4 {
+  font-weight: 800;
+  letter-spacing: -0.02em; /* Tighter tracking for headlines */
+}
+
+/* Utility for the Lime Green Accent */
+.bg-accent {
+  background-color: var(--accent-color);
+  color: #000;
+}
